@@ -1,52 +1,29 @@
-<h1>Hi 👋, I'm Dani Marin</h1>
+# Dani Marín
 
-<p>Welcome to my page! </br> A passionate full stack developer from <b>Barcelona, Spain 🇪🇸</b></p>
-<h3>Things I code with</h3>
-<p>
+Full stack developer at [BGEO Open GIS](https://www.bgeo.es), near Barcelona. I lead the data model of [Giswater](https://giswater.org), open-source software for managing water supply and sewer networks.
 
-  <img alt="PostgreSQL" src="https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img alt="Javascript" src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E" />
-  <img alt="Typescript" src="https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img alt="SASS" src="https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white" />
-  <img alt="CSS3" src="https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white" />
-  <img alt="HTML5" src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" />
-  <img alt="Tailwind" src="https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white" />
-  <img alt="NextJS" src="https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white" />
-  <img alt="React" src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" />
-  <img alt="Astro" src="https://img.shields.io/badge/astro-%232C2052.svg?style=for-the-badge&logo=astro&logoColor=white" />
-  <img alt="Docker" src="https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white" />
-  <img alt="NodeJS" src="https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white" />
-  <img alt="PNPM" src="https://img.shields.io/badge/pnpm-%234a4a4a.svg?style=for-the-badge&logo=pnpm&logoColor=f69220" />
-  <img alt="WordPress" src="https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white" />
+## City 3D
 
-</p>
-<h3>👐🏻 Open source projects</h3>
-<table>
-  <thead align="center">
-    <tr border: none;>
-      <td><b>🎁 Projects</b></td>
-      <td><b>⭐ Stars</b></td>
-      <td><b>📚 Forks</b></td>
-      <td><b>🛎 Issues</b></td>
-      <td><b>📬 Pull requests</b></td>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><a href="https://github.com/Giswater/giswater_qgis_plugin"><b>Giswater</b></a></td>
-      <td><img alt="Stars" src="https://img.shields.io/github/stars/giswater/giswater_qgis_plugin?style=flat-square&labelColor=343b41"/></td>
-      <td><img alt="Forks" src="https://img.shields.io/github/forks/giswater/giswater_qgis_plugin?style=flat-square&labelColor=343b41"/></td>
-      <td><img alt="Issues" src="https://img.shields.io/github/issues/giswater/giswater_qgis_plugin?style=flat-square&labelColor=343b41"/></td>
-      <td><img alt="Pull Requests" src="https://img.shields.io/github/issues-pr/giswater/giswater_qgis_plugin?style=flat-square&labelColor=343b41"/></td>
-    </tr>
-	  <tr>
-      <td><a href="https://github.com/giswater/giswater_dbmodel"><b>Giswater DB Model</b></a></td>
-      <td><img alt="Stars" src="https://img.shields.io/github/stars/giswater/giswater_dbmodel?style=flat-square&labelColor=343b41"/></td>
-      <td><img alt="Forks" src="https://img.shields.io/github/forks/giswater/giswater_dbmodel?style=flat-square&labelColor=343b41"/></td>
-      <td><img alt="Issues" src="https://img.shields.io/github/issues/giswater/giswater_dbmodel?style=flat-square&labelColor=343b41"/></td>
-      <td><img alt="Pull Requests" src="https://img.shields.io/github/issues-pr/giswater/giswater_dbmodel?style=flat-square&labelColor=343b41"/></td>
-    </tr>
-  </tbody>
-</table>
-<h3>👁️ Where to find me</h3>
-<p><a href="https://github.com/danimarindev" style="text-decoration:none;"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a><a href="https://x.com/danimarin_04" style="text-decoration:none;"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a><a href="https://www.linkedin.com/in/danimarines" style="text-decoration:none;"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a></p>
+Search for a city or landmark and get a 3D model of it in your browser, with real terrain. You can save it as a PNG, download it as GLB or share it as a link. Built with Next.js, TypeScript, MapLibre GL and Three.js.
+
+**[Try the live demo →](https://projects.danimarin.dev/city)**
+
+[![City 3D model of the Eiffel Tower and the Seine in Snow mode](assets/city-3d.jpg)](https://projects.danimarin.dev/city)
+
+## Giswater
+
+- [giswater/plugin](https://github.com/giswater/plugin): QGIS plugin for water and sewer network management, on PostgreSQL / PostGIS.
+- [giswater/api](https://github.com/giswater/api): FastAPI service for Giswater.
+- [giswater/docs](https://github.com/giswater/docs): project documentation.
+
+I spoke about [testing Giswater with pgTAP](https://lnkd.in/p/eSjsU3qW) at SIG Libre 2025 in Girona.
+
+## Tech I use most
+
+- **Backend:** Python, FastAPI, Flask
+- **Data and GIS:** PostgreSQL, PostGIS, QGIS
+- **Web:** TypeScript, JavaScript, React
+
+## Contact
+
+[danimarin.dev](https://danimarin.dev) · [LinkedIn](https://www.linkedin.com/in/danimarines/) · [X](https://x.com/danimarin_04)
