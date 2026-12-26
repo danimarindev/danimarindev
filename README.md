@@ -26,4 +26,4 @@ I spoke about [testing Giswater with pgTAP](https://lnkd.in/p/eSjsU3qW) at SIG L
 
 ## Contact
 
-[danimarin.dev](https://danimarin.dev) · [LinkedIn](https://www.linkedin.com/in/danimarines/) · [X](https://x.com/danimarin_04)
+[danimarin.dev](https://danimarin.dev) · [hola@danimarin.dev](mailto:hola@danimarin.dev) · [LinkedIn](https://www.linkedin.com/in/danimarines/) · [X](https://x.com/danimarin_04)
